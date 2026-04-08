@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.cherrytv" name="CherryTV" version="0.0.1" provider-name="CherryTV">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">CherryTV baseline repository.</summary>
+    <description lang="en_GB">Initial clean CherryTV repository baseline for a Kodi 21 Python video addon.</description>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+    <platform>all</platform>
+    <language>en</language>
+    <license>All Rights Reserved</license>
+  </extension>
+</addon>
